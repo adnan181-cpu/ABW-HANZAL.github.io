@@ -1,0 +1,30 @@
+body {
+  font-family: "Tahoma", sans-serif;
+  background-color: #f8f9fa;
+  direction: rtl;
+}
+
+/* الكروت */
+.card {
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* العناوين */
+h1, h2, h3 {
+  color: #2c3e50;
+}
+
+/* النماذج */
+form {
+  max-width: 500px;
+  margin: auto;
+}
+
+/* الفوتر */
+footer {
+  font-size: 14px;
+  color: #555;
+}
